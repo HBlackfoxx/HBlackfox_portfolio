@@ -2,7 +2,7 @@
 
 > Personal portfolio and blog showcasing expertise in Industrial Engineering, AI, and Blockchain technology.
 
-🌐 **Live Site:** [boukri.me](https://boukri.me)
+🌐 **Live Site:** [boukri.me](https://boukri.fr)
 
 ---
 
@@ -207,7 +207,7 @@ This project is open source and available under the [MIT License](LICENSE).
 ## 👤 Author
 
 **Mohamed Boukri**
-- Website: [boukri.me](https://boukri.me)
+- Website: [boukri.me](https://boukri.fr)
 - LinkedIn: [mohamed-boukri](https://www.linkedin.com/in/mohamed-boukri-427b37189/)
 - GitHub: [@HBlackfoxx](https://github.com/HBlackfoxx)
 - Email: contact@boukri.me
